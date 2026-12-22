@@ -1,5 +1,5 @@
 "use strict";
-const LAGER = "side-c36f44b7";
+const LAGER = "side-b3b17943";
 const FORHAND = ["./","./icon.svg","./manifest.webmanifest","./pwa.js","./style.css","./tjenester/hudpleie/","./tjenester/microneedling/"];
 
 self.addEventListener("install", (e) => {
